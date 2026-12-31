@@ -1,48 +1,24 @@
-# Tian Zhongfei · AI Agent / LLM Application Engineering
+# Zhongfei Tian (田中斐)
 
-I build **AI-agent workflows, retrieval/evidence systems, and data-driven decision demos**. My current focus is turning messy research or competition tasks into auditable pipelines with **Spec Lock, evidence cards, Test Oracle, review gates, and reproducible delivery**.
+AI Systems & Agent Engineering · Multimodal Workflows & Evaluation · NPU Graph Scheduling
 
-> Seeking AI Agent / LLM Application / Research Engineering internship roles.
+I build retrieval, evaluation, and agent systems, and I work on scheduling and robustness problems where the measurement has to be explicit.
 
-## Proof of Work
+## Focus
 
-| Signal | Evidence | Link |
-| --- | --- | --- |
-| Multi-agent workflow | ResearchLoop used across 5 projects; APMCM delivered 4 modeling tasks + paper + reproducible package in 74 hours. | [ResearchLoop](https://github.com/124-creator/ResearchLoop) / [V4 Demo](https://124-creator.github.io/ResearchLoop/) |
-| Retrieval + citation verification | ScholarLoop evaluates 597 LitSearch queries and ships a click-to-verify evidence-chain demo. | [ScholarLoop](https://github.com/124-creator/ScholarLoop) / [Demo](https://124-creator.github.io/ScholarLoop/) |
-| Runnable decision demo | GeoMICP-AI ships a live risk-map dashboard with 202 desensitized demo samples, 3D sandbox, Top-K inspection, and carbon comparison. | [Live demo](https://124-creator.github.io/GeoMICP-AI/) |
-| Competition signal | Aftershock forecasting qualification stage tied for 1st; full solution remains private while ranking is active. | Private until competition closes |
+- **Production multimodal AI and agent systems.** Internship work on the SuperSense creation platform, used by external e-commerce teams: [deswayai.com](https://deswayai.com/).
+- **Hybrid RAG and evaluation engineering.** [campus-rag-qa](https://github.com/124-creator/campus-rag-qa) combines vector and keyword retrieval, multi-query RRF, citation checks, and refusal thresholds, with a synthetic corpus and a 45-question evaluation set.
+- **Systems optimization and robust machine learning.** Multi-core NPU graph scheduling, and time-series forecasting when structured input is missing.
 
-## Featured Projects
+## Featured repositories
 
-### [ResearchLoop](https://github.com/124-creator/ResearchLoop) / [V4 Demo](https://124-creator.github.io/ResearchLoop/)
-Dual-loop multi-agent workflow for research and engineering delivery. It freezes ambiguous goals into specs, maps risks, separates route selection from execution, and requires review gates before final claims.
+| Repository | What it shows |
+| --- | --- |
+| [campus-rag-qa](https://github.com/124-creator/campus-rag-qa) | Hybrid RAG and evaluation: 0.7 vector + 0.3 keyword retrieval with title boost, multi-query RRF, citation and faithfulness checks, and refusal calibration. Includes a fictional Starlight University corpus. |
+| [GeoMICP-AI](https://github.com/124-creator/GeoMICP-AI) | Desensitized slope-risk and MICP decision dashboard. The public demo uses synthetic samples, not original competition data. |
 
-**Keywords:** AI Agent, multi-agent workflow, prompt contract, Test Oracle, worktree, review gates
+## Research and honors
 
-### [ScholarLoop](https://github.com/124-creator/ScholarLoop) / [Demo](https://124-creator.github.io/ScholarLoop/)
-A trusted academic search and evidence-chain prototype. Click-to-verify evidence demo: 989 highlightable fields, mismatch = 0, and 120 trace steps with fabrication = 0. It combines query decomposition, retrieval ranking, external source checks, evidence cards, and citation verification.
-
-**Keywords:** RAG, BM25, embeddings, Cross-Encoder, OpenAlex, Crossref, citation audit
-
-### [GeoMICP-AI](https://github.com/124-creator/GeoMICP-AI) / [Live Demo](https://124-creator.github.io/GeoMICP-AI/)
-A desensitized geospatial risk-map demo from an intelligent-construction competition project. It demonstrates a practical React dashboard with risk mapping, 3D sandbox, model explanation, Top-K patrol list, and low-carbon MICP decision support.
-
-**Keywords:** React, TypeScript, Vite, Leaflet, Three.js, ECharts, SHAP-style explainability
-
-## Tech Stack
-
-- **AI Agent / LLM:** OpenAI Codex, Claude Code, prompt engineering, multi-agent orchestration, spec-driven delivery
-- **Retrieval / RAG:** BM25, embeddings, Cross-Encoder, OpenAlex, Crossref, evidence cards, citation verification
-- **Engineering:** Python, pytest, FastAPI / stdlib Web API, React, TypeScript, Vite, Git / Worktree
-- **Modeling:** PyTorch, Scikit-learn, XGBoost, time series validation, SHAP, geospatial decision support
-
-## Current Focus
-
-- Building agent workflows that are easy to audit, reproduce, and hand off.
-- Turning LLM outputs into evidence-linked artifacts rather than unsupported claims.
-- Packaging research projects into recruiter-friendly GitHub repos and live demos.
-
-## Public Boundary
-
-Public repositories are intentionally sanitized. I do not publish private datasets, active competition submission code, real engineering coordinates, phone numbers, credentials, or unpublished full research packages.
+- 23rd Huawei Cup, Problem A: National First Prize, Problem A rank 25. Multi-core NPU computation-graph scheduling.
+- Time-series robustness under structured outages. First-author manuscripts under review at *Applied Soft Computing*, *Neurocomputing*, and *Advanced Engineering Informatics*.
+- ORCID: [0009-0007-3856-8792](https://orcid.org/0009-0007-3856-8792)
